@@ -3,6 +3,11 @@ https://github.com/aibolem/3D-Cellular-Automata/wiki/
 
 2 days hჳ-way to acchive that repository:
 
+A rose-producing cyclic cellular automaton
+[432](https://english.rejbrand.se/rejbrand/article.asp?ItemIndex=432)
+2017-03-20
+In addition to [the generalisations](https://english.rejbrand.se/rejbrand/article.asp?ItemIndex=431) to the [standard cyclic cellular automaton](https://english.rejbrand.se/rejbrand/article.asp?ItemIndex=430) we saw yesterday, it is natural to investigate what happens if you increase a cell’s value not by one, but by two, three, or more every time it should be updated (not altering the condition). It turns out, at least for N = 24 states and the standard threshold (1), that you obtain rounded square spirals if you increase by two instead of by one:
+
 
 https://english.rejbrand.se/rejbrand/article.asp?ItemIndex=432
 
