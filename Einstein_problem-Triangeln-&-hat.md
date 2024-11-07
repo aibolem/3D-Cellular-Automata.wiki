@@ -19,3 +19,31 @@ https://www.cs.cmu.edu/~quake/triangle.html
 other epoque 
 
 ![image](https://github.com/user-attachments/assets/53235253-dce2-4de7-94c9-7a9a9269744f)
+
+___________________________________________
+
+db PETiT ALYS 🥨 
+
+
+https://barionleg.github.io/comamino-polymer/build/superid/index.html
+
+![image](https://github.com/user-attachments/assets/614fbef2-5fa5-4a32-906a-63ea8ceeed09)
+
+[kodböckICA](https://barionleg.github.io/comamino-polymer/build/superid/index.html)
+___________________________________________
+
+☄ COMETS тО бАЛб
+
+
+https://barionleg.github.io/comamino-polymer/build/cobaldb/index.html
+
+![image](https://github.com/user-attachments/assets/f097eb8a-199b-41d5-94fe-36d9e02a87b3)
+
+https://barionleg.github.io/comamino-polymer/build/district/map.html
+
+![image](https://github.com/user-attachments/assets/5a77810c-da5b-4217-81ea-0723401d623d)
+
+
+[ი.ბ.](https://barionleg.github.io/comamino-polymer/build/cobaldb/index.html)
+
+
