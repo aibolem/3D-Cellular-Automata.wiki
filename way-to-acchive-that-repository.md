@@ -26,8 +26,6 @@ https://www.polymagnet.spb.ru/kompaniya_polimagnit_spb/calc/
 
 остаточная индукция br https://ru.wikipedia.org/wiki/Остаточная_намагниченность
 
-![image](https://github.com/user-attachments/assets/eb7f517b-6822-48bc-b184-2ab4c4c33b56)
-
 
 https://magnet-prof.ru/index.php/glossa%CC%81riy-po-magnitam.html
 
@@ -36,3 +34,7 @@ https://magnet-prof.ru/index.php/glossa%CC%81riy-po-magnitam.html
 https://ru.wikipedia.org/wiki/Остаточная_намагниченность
 
 https://en.wikipedia.org/wiki/Remanence
+
+![image](https://github.com/user-attachments/assets/eb7f517b-6822-48bc-b184-2ab4c4c33b56)
+
+
