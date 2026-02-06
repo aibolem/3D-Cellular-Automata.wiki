@@ -1,6 +1,44 @@
 [math code ](https://github.com/aibolem/3D-Cellular-Automata/wiki/A_math_code)
 
-
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msub>
+    <mi>u</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>t</mi>
+    </mrow>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mi>z</mi>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mn>0</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="1em"></mspace>
+  </mstyle>
+  <mtext>and</mtext>
+  <mstyle scriptlevel="0">
+    <mspace width="1em"></mspace>
+  </mstyle>
+  <msub>
+    <mi>v</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>t</mi>
+    </mrow>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mi>z</mi>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <msub>
+    <mi>s</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>t</mi>
+    </mrow>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mi>z</mi>
+  <mo stretchy="false">)</mo>
+</math>
 ___
 ___
 
