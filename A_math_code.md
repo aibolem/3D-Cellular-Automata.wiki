@@ -77,10 +77,11 @@
   <mstyle scriptlevel="0">
     <mspace width="2em"></mspace>
   </mstyle>
-  <mo stretchy="false">(</mo>
-  <mn>2</mn>
-  <mo stretchy="false">)</mo>
+
 </math>
+
+___
+___
 
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mi>r</mi>
