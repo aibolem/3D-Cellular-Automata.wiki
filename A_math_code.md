@@ -200,6 +200,6 @@ snowfleack ❄ ЯRвтОмАтО автомат 🎰 დიდოსტატი
 "ალბათობის თევორდიის აქსივომის ტრიბორი"
 
 
-<img width="1020" height="180" alt="image" src="https://github.com/user-attachments/assets/1f928830-093a-4a2b-9adc-b85767781285" />
+<img width="1020" height="980" alt="image" src="https://github.com/user-attachments/assets/1f928830-093a-4a2b-9adc-b85767781285" />
 
 
