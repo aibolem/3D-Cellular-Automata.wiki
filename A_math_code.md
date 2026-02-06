@@ -1,5 +1,48 @@
 [math code ](https://github.com/aibolem/3D-Cellular-Automata/wiki/A_math_code)
 
+
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mi>R</mi>
+  <mo>&gt;</mo>
+  <msub>
+    <mi>R</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>0</mn>
+    </mrow>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mi>l</mi>
+  <mo>,</mo>
+  <mi>&#x3B2;</mi>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mn>1</mn>
+  <mo>+</mo>
+  <mo stretchy="false">(</mo>
+  <mi>l</mi>
+  <mo>+</mo>
+  <mn>2</mn>
+  <mo stretchy="false">)</mo>
+  <mo stretchy="false">(</mo>
+  <mi>l</mi>
+  <mo>+</mo>
+  <mi>&#x3B2;</mi>
+  <mi>l</mi>
+  <mo>+</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="2em"></mspace>
+  </mstyle>
+</math>
+
+___
+___
+
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <msub>
     <mi>&#x3C4;</mi>
@@ -104,10 +147,12 @@ ___
   <mstyle scriptlevel="0">
     <mspace width="2em"></mspace>
   </mstyle>
-  <mo stretchy="false">(</mo>
-  <mn>3</mn>
-  <mo stretchy="false">)</mo>
+
 </math>
+
+___
+___
+
 
 snowfleack ❄ ЯRвтОмАтО автомат 🎰 დიდოსტატის მარჯვენის 
 
