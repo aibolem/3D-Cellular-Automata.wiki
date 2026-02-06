@@ -1,6 +1,9 @@
 [math code ](https://github.com/aibolem/3D-Cellular-Automata/wiki/A_math_code)
 
 
+___
+___
+
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mi>R</mi>
   <mo>&gt;</mo>
